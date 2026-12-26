@@ -24,7 +24,7 @@ PARTS MADE BY OTHERS
 These parts keep their own licenses, and nothing above limits them:
 - Node.js, Copyright Node.js contributors, MIT License and others:
   https://github.com/nodejs/node/blob/main/LICENSE
-- Node.js packages in server/node_modules, each with its license in its folder
+- Node.js packages inside server/dist, see server/THIRD_PARTY_LICENSES.txt
 - Fonts Chakra Petch and Outfit, SIL Open Font License 1.1:
   https://openfontlicense.org
 - Made with GameMaker. GameMaker is a trademark of YoYo Games Ltd.
