@@ -1,0 +1,30 @@
+DO YOU HEAR ME? - LICENSE
+Copyright (c) 2026 YigitBudur. All rights reserved.
+
+You may
+- download, install and play the game free of charge, on as many of your own
+  computers as you like
+- make copies for your own backup
+- record, stream and share pictures and videos of the game, also if you earn
+  money with them
+
+You may not, without written permission
+- sell, rent or re-upload the game or parts of it, or pass on changed copies.
+  Share the link to the official download page instead
+- take pictures, sounds, texts or code out of the game and use them elsewhere
+- use the game to harm others or to disturb servers that other people run
+
+The game is provided "as is", without warranty of any kind, as far as the law
+allows. The author is not liable for damage or lost data that comes from using
+it. Rights that the law gives you and that cannot be excluded stay as they are.
+
+This license ends if you break it. Delete your copies in that case.
+
+PARTS MADE BY OTHERS
+These parts keep their own licenses, and nothing above limits them:
+- Node.js, Copyright Node.js contributors, MIT License and others:
+  https://github.com/nodejs/node/blob/main/LICENSE
+- Node.js packages in server/node_modules, each with its license in its folder
+- Fonts Chakra Petch and Outfit, SIL Open Font License 1.1:
+  https://openfontlicense.org
+- Made with GameMaker. GameMaker is a trademark of YoYo Games Ltd.
